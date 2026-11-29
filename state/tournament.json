@@ -13,14 +13,14 @@
     "cleaver"
   ],
   "round": 8,
-  "matchIndex": 0,
+  "matchIndex": 1,
   "bracket": [
     {
       "a": "staff",
       "b": "tomahawk",
-      "winner": null,
-      "seed": null,
-      "video": null
+      "winner": "staff",
+      "seed": 2952430085,
+      "video": "https://youtu.be/KBRdWTdQgYw"
     },
     {
       "a": "dual_daggers",
