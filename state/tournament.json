@@ -1,83 +1,51 @@
 {
-  "n": 37,
-  "id": 37,
+  "n": 38,
+  "id": 38,
   "size": 8,
   "entrants": [
-    "axe",
-    "whip",
-    "scythe",
+    "staff",
+    "tomahawk",
+    "dual_daggers",
+    "nunchaku",
     "hammer",
-    "sword",
-    "rapier",
-    "chainsaw",
-    "warhammer"
+    "boomerang",
+    "flail",
+    "cleaver"
   ],
-  "round": 2,
+  "round": 8,
   "matchIndex": 0,
   "bracket": [
     {
-      "a": "whip",
-      "b": "sword",
+      "a": "staff",
+      "b": "tomahawk",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "dual_daggers",
+      "b": "nunchaku",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "hammer",
+      "b": "boomerang",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "flail",
+      "b": "cleaver",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [
-    {
-      "round": 8,
-      "matches": [
-        {
-          "a": "axe",
-          "b": "whip",
-          "winner": "whip",
-          "seed": 288426288,
-          "video": "https://youtu.be/Q1GZwfxBzYQ"
-        },
-        {
-          "a": "scythe",
-          "b": "hammer",
-          "winner": "scythe",
-          "seed": 305203907,
-          "video": "https://youtu.be/RzDcP3s2rBw"
-        },
-        {
-          "a": "sword",
-          "b": "rapier",
-          "winner": "sword",
-          "seed": 321981526,
-          "video": "https://youtu.be/0tPqyXbEpDk"
-        },
-        {
-          "a": "chainsaw",
-          "b": "warhammer",
-          "winner": "warhammer",
-          "seed": 338759145,
-          "video": "https://youtu.be/-352dda_37E"
-        }
-      ]
-    },
-    {
-      "round": 4,
-      "matches": [
-        {
-          "a": "whip",
-          "b": "scythe",
-          "winner": "whip",
-          "seed": 1517920180,
-          "video": "https://youtu.be/rt1v9W209HA"
-        },
-        {
-          "a": "sword",
-          "b": "warhammer",
-          "winner": "sword",
-          "seed": 1534697799,
-          "video": "https://youtu.be/h2k1mu-fW94"
-        }
-      ]
-    }
-  ],
+  "history": [],
   "champion": null,
-  "started": "2026-11-27T00:47:58.656Z",
-  "previousChampion": "scythe"
+  "started": "2026-11-29T07:52:06.392Z",
+  "previousChampion": "whip"
 }
