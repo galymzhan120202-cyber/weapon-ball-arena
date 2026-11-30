@@ -13,7 +13,7 @@
     "cleaver"
   ],
   "round": 8,
-  "matchIndex": 2,
+  "matchIndex": 3,
   "bracket": [
     {
       "a": "staff",
@@ -32,9 +32,9 @@
     {
       "a": "hammer",
       "b": "boomerang",
-      "winner": null,
-      "seed": null,
-      "video": null
+      "winner": "boomerang",
+      "seed": 2918874847,
+      "video": "https://youtu.be/eEhLRw5k0l0"
     },
     {
       "a": "flail",
