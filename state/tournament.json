@@ -12,39 +12,59 @@
     "flail",
     "cleaver"
   ],
-  "round": 8,
-  "matchIndex": 3,
+  "round": 4,
+  "matchIndex": 0,
   "bracket": [
     {
       "a": "staff",
-      "b": "tomahawk",
-      "winner": "staff",
-      "seed": 2952430085,
-      "video": "https://youtu.be/KBRdWTdQgYw"
-    },
-    {
-      "a": "dual_daggers",
       "b": "nunchaku",
-      "winner": "nunchaku",
-      "seed": 2935652466,
-      "video": "https://youtu.be/HNXKlE9vu6M"
+      "winner": null,
+      "seed": null,
+      "video": null
     },
     {
-      "a": "hammer",
-      "b": "boomerang",
-      "winner": "boomerang",
-      "seed": 2918874847,
-      "video": "https://youtu.be/eEhLRw5k0l0"
-    },
-    {
-      "a": "flail",
-      "b": "cleaver",
+      "a": "boomerang",
+      "b": "flail",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [],
+  "history": [
+    {
+      "round": 8,
+      "matches": [
+        {
+          "a": "staff",
+          "b": "tomahawk",
+          "winner": "staff",
+          "seed": 2952430085,
+          "video": "https://youtu.be/KBRdWTdQgYw"
+        },
+        {
+          "a": "dual_daggers",
+          "b": "nunchaku",
+          "winner": "nunchaku",
+          "seed": 2935652466,
+          "video": "https://youtu.be/HNXKlE9vu6M"
+        },
+        {
+          "a": "hammer",
+          "b": "boomerang",
+          "winner": "boomerang",
+          "seed": 2918874847,
+          "video": "https://youtu.be/eEhLRw5k0l0"
+        },
+        {
+          "a": "flail",
+          "b": "cleaver",
+          "winner": "flail",
+          "seed": 2902097228,
+          "video": "https://youtu.be/5SFBcBrEjDg"
+        }
+      ]
+    }
+  ],
   "champion": null,
   "started": "2026-11-29T07:52:06.392Z",
   "previousChampion": "whip"
