@@ -1,83 +1,51 @@
 {
-  "n": 38,
-  "id": 38,
+  "n": 39,
+  "id": 39,
   "size": 8,
   "entrants": [
-    "staff",
-    "tomahawk",
+    "axe",
+    "warhammer",
+    "mace",
+    "kunai",
     "dual_daggers",
     "nunchaku",
-    "hammer",
-    "boomerang",
-    "flail",
-    "cleaver"
+    "war_axe",
+    "shuriken"
   ],
-  "round": 2,
+  "round": 8,
   "matchIndex": 0,
   "bracket": [
     {
-      "a": "staff",
-      "b": "boomerang",
+      "a": "axe",
+      "b": "warhammer",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "mace",
+      "b": "kunai",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "dual_daggers",
+      "b": "nunchaku",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "war_axe",
+      "b": "shuriken",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [
-    {
-      "round": 8,
-      "matches": [
-        {
-          "a": "staff",
-          "b": "tomahawk",
-          "winner": "staff",
-          "seed": 2952430085,
-          "video": "https://youtu.be/KBRdWTdQgYw"
-        },
-        {
-          "a": "dual_daggers",
-          "b": "nunchaku",
-          "winner": "nunchaku",
-          "seed": 2935652466,
-          "video": "https://youtu.be/HNXKlE9vu6M"
-        },
-        {
-          "a": "hammer",
-          "b": "boomerang",
-          "winner": "boomerang",
-          "seed": 2918874847,
-          "video": "https://youtu.be/eEhLRw5k0l0"
-        },
-        {
-          "a": "flail",
-          "b": "cleaver",
-          "winner": "flail",
-          "seed": 2902097228,
-          "video": "https://youtu.be/5SFBcBrEjDg"
-        }
-      ]
-    },
-    {
-      "round": 4,
-      "matches": [
-        {
-          "a": "staff",
-          "b": "nunchaku",
-          "winner": "staff",
-          "seed": 466842937,
-          "video": "https://youtu.be/Ik2a0xMEfjg"
-        },
-        {
-          "a": "boomerang",
-          "b": "flail",
-          "winner": "boomerang",
-          "seed": 450065318,
-          "video": "https://youtu.be/6-bB86bNgPE"
-        }
-      ]
-    }
-  ],
+  "history": [],
   "champion": null,
-  "started": "2026-11-29T07:52:06.392Z",
-  "previousChampion": "whip"
+  "started": "2026-12-02T05:46:09.119Z",
+  "previousChampion": "boomerang"
 }
