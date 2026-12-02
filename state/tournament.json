@@ -13,14 +13,14 @@
     "shuriken"
   ],
   "round": 8,
-  "matchIndex": 0,
+  "matchIndex": 1,
   "bracket": [
     {
       "a": "axe",
       "b": "warhammer",
-      "winner": null,
-      "seed": null,
-      "video": null
+      "winner": "axe",
+      "seed": 1791222258,
+      "video": "https://youtu.be/OG3T2-Ly4qU"
     },
     {
       "a": "mace",
