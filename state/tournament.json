@@ -12,39 +12,59 @@
     "war_axe",
     "shuriken"
   ],
-  "round": 8,
-  "matchIndex": 3,
+  "round": 4,
+  "matchIndex": 0,
   "bracket": [
     {
       "a": "axe",
-      "b": "warhammer",
-      "winner": "axe",
-      "seed": 1791222258,
-      "video": "https://youtu.be/OG3T2-Ly4qU"
-    },
-    {
-      "a": "mace",
-      "b": "kunai",
-      "winner": "mace",
-      "seed": 1807999877,
-      "video": "https://youtu.be/ermtQs0QVQM"
+      "b": "mace",
+      "winner": null,
+      "seed": null,
+      "video": null
     },
     {
       "a": "dual_daggers",
-      "b": "nunchaku",
-      "winner": "dual_daggers",
-      "seed": 1757667020,
-      "video": "https://youtu.be/KvZUj0rhEoU"
-    },
-    {
-      "a": "war_axe",
-      "b": "shuriken",
+      "b": "war_axe",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [],
+  "history": [
+    {
+      "round": 8,
+      "matches": [
+        {
+          "a": "axe",
+          "b": "warhammer",
+          "winner": "axe",
+          "seed": 1791222258,
+          "video": "https://youtu.be/OG3T2-Ly4qU"
+        },
+        {
+          "a": "mace",
+          "b": "kunai",
+          "winner": "mace",
+          "seed": 1807999877,
+          "video": "https://youtu.be/ermtQs0QVQM"
+        },
+        {
+          "a": "dual_daggers",
+          "b": "nunchaku",
+          "winner": "dual_daggers",
+          "seed": 1757667020,
+          "video": "https://youtu.be/KvZUj0rhEoU"
+        },
+        {
+          "a": "war_axe",
+          "b": "shuriken",
+          "winner": "war_axe",
+          "seed": 1774444639,
+          "video": "https://youtu.be/tUkD7-Gk-tE"
+        }
+      ]
+    }
+  ],
   "champion": null,
   "started": "2026-12-02T05:46:09.119Z",
   "previousChampion": "boomerang"
