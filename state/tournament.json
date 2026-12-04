@@ -12,19 +12,12 @@
     "war_axe",
     "shuriken"
   ],
-  "round": 4,
-  "matchIndex": 1,
+  "round": 2,
+  "matchIndex": 0,
   "bracket": [
     {
       "a": "axe",
-      "b": "mace",
-      "winner": "axe",
-      "seed": 1546097870,
-      "video": "https://youtu.be/CHINjVV52eQ"
-    },
-    {
-      "a": "dual_daggers",
-      "b": "war_axe",
+      "b": "dual_daggers",
       "winner": null,
       "seed": null,
       "video": null
@@ -61,6 +54,25 @@
           "winner": "war_axe",
           "seed": 1774444639,
           "video": "https://youtu.be/tUkD7-Gk-tE"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "matches": [
+        {
+          "a": "axe",
+          "b": "mace",
+          "winner": "axe",
+          "seed": 1546097870,
+          "video": "https://youtu.be/CHINjVV52eQ"
+        },
+        {
+          "a": "dual_daggers",
+          "b": "war_axe",
+          "winner": "dual_daggers",
+          "seed": 1562875489,
+          "video": "https://youtu.be/NBjeSSr0VhI"
         }
       ]
     }
