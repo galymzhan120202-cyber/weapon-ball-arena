@@ -1,83 +1,51 @@
 {
-  "n": 39,
-  "id": 39,
+  "n": 40,
+  "id": 40,
   "size": 8,
   "entrants": [
-    "axe",
-    "warhammer",
-    "mace",
-    "kunai",
-    "dual_daggers",
-    "nunchaku",
     "war_axe",
-    "shuriken"
+    "boomerang",
+    "halberd",
+    "spear",
+    "katana",
+    "warhammer",
+    "kunai",
+    "chainsaw"
   ],
-  "round": 2,
+  "round": 8,
   "matchIndex": 0,
   "bracket": [
     {
-      "a": "axe",
-      "b": "dual_daggers",
+      "a": "war_axe",
+      "b": "boomerang",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "halberd",
+      "b": "spear",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "katana",
+      "b": "warhammer",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "kunai",
+      "b": "chainsaw",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [
-    {
-      "round": 8,
-      "matches": [
-        {
-          "a": "axe",
-          "b": "warhammer",
-          "winner": "axe",
-          "seed": 1791222258,
-          "video": "https://youtu.be/OG3T2-Ly4qU"
-        },
-        {
-          "a": "mace",
-          "b": "kunai",
-          "winner": "mace",
-          "seed": 1807999877,
-          "video": "https://youtu.be/ermtQs0QVQM"
-        },
-        {
-          "a": "dual_daggers",
-          "b": "nunchaku",
-          "winner": "dual_daggers",
-          "seed": 1757667020,
-          "video": "https://youtu.be/KvZUj0rhEoU"
-        },
-        {
-          "a": "war_axe",
-          "b": "shuriken",
-          "winner": "war_axe",
-          "seed": 1774444639,
-          "video": "https://youtu.be/tUkD7-Gk-tE"
-        }
-      ]
-    },
-    {
-      "round": 4,
-      "matches": [
-        {
-          "a": "axe",
-          "b": "mace",
-          "winner": "axe",
-          "seed": 1546097870,
-          "video": "https://youtu.be/CHINjVV52eQ"
-        },
-        {
-          "a": "dual_daggers",
-          "b": "war_axe",
-          "winner": "dual_daggers",
-          "seed": 1562875489,
-          "video": "https://youtu.be/NBjeSSr0VhI"
-        }
-      ]
-    }
-  ],
+  "history": [],
   "champion": null,
-  "started": "2026-12-02T05:46:09.119Z",
-  "previousChampion": "boomerang"
+  "started": "2026-12-04T23:30:50.356Z",
+  "previousChampion": "axe"
 }
