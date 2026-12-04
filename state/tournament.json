@@ -13,14 +13,14 @@
     "shuriken"
   ],
   "round": 4,
-  "matchIndex": 0,
+  "matchIndex": 1,
   "bracket": [
     {
       "a": "axe",
       "b": "mace",
-      "winner": null,
-      "seed": null,
-      "video": null
+      "winner": "axe",
+      "seed": 1546097870,
+      "video": "https://youtu.be/CHINjVV52eQ"
     },
     {
       "a": "dual_daggers",
