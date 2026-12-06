@@ -12,19 +12,12 @@
     "kunai",
     "chainsaw"
   ],
-  "round": 4,
-  "matchIndex": 1,
+  "round": 2,
+  "matchIndex": 0,
   "bracket": [
     {
       "a": "war_axe",
-      "b": "spear",
-      "winner": "war_axe",
-      "seed": 2472916274,
-      "video": "https://youtu.be/Pl1uYmoErRo"
-    },
-    {
-      "a": "katana",
-      "b": "kunai",
+      "b": "katana",
       "winner": null,
       "seed": null,
       "video": null
@@ -61,6 +54,25 @@
           "winner": "kunai",
           "seed": 2211014267,
           "video": "https://youtu.be/_VjFNOVusWo"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "matches": [
+        {
+          "a": "war_axe",
+          "b": "spear",
+          "winner": "war_axe",
+          "seed": 2472916274,
+          "video": "https://youtu.be/Pl1uYmoErRo"
+        },
+        {
+          "a": "katana",
+          "b": "kunai",
+          "winner": "katana",
+          "seed": 2489693893,
+          "video": "https://youtu.be/34C9QK7uGJA"
         }
       ]
     }
