@@ -13,14 +13,14 @@
     "chainsaw"
   ],
   "round": 4,
-  "matchIndex": 0,
+  "matchIndex": 1,
   "bracket": [
     {
       "a": "war_axe",
       "b": "spear",
-      "winner": null,
-      "seed": null,
-      "video": null
+      "winner": "war_axe",
+      "seed": 2472916274,
+      "video": "https://youtu.be/Pl1uYmoErRo"
     },
     {
       "a": "katana",
