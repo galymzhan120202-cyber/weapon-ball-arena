@@ -1,83 +1,51 @@
 {
-  "n": 40,
-  "id": 40,
+  "n": 41,
+  "id": 41,
   "size": 8,
   "entrants": [
-    "war_axe",
-    "boomerang",
-    "halberd",
     "spear",
-    "katana",
-    "warhammer",
+    "cleaver",
+    "rapier",
+    "tomahawk",
+    "halberd",
     "kunai",
-    "chainsaw"
+    "chainsaw",
+    "whip"
   ],
-  "round": 2,
+  "round": 8,
   "matchIndex": 0,
   "bracket": [
     {
-      "a": "war_axe",
-      "b": "katana",
+      "a": "spear",
+      "b": "cleaver",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "rapier",
+      "b": "tomahawk",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "halberd",
+      "b": "kunai",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "chainsaw",
+      "b": "whip",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [
-    {
-      "round": 8,
-      "matches": [
-        {
-          "a": "war_axe",
-          "b": "boomerang",
-          "winner": "war_axe",
-          "seed": 2227791886,
-          "video": "https://youtu.be/jWz3IyDC_oI"
-        },
-        {
-          "a": "halberd",
-          "b": "spear",
-          "winner": "spear",
-          "seed": 2244569505,
-          "video": "https://youtu.be/MfLE4n6ngZk"
-        },
-        {
-          "a": "katana",
-          "b": "warhammer",
-          "winner": "katana",
-          "seed": 2194236648,
-          "video": "https://youtu.be/cMfTPh8RXDk"
-        },
-        {
-          "a": "kunai",
-          "b": "chainsaw",
-          "winner": "kunai",
-          "seed": 2211014267,
-          "video": "https://youtu.be/_VjFNOVusWo"
-        }
-      ]
-    },
-    {
-      "round": 4,
-      "matches": [
-        {
-          "a": "war_axe",
-          "b": "spear",
-          "winner": "war_axe",
-          "seed": 2472916274,
-          "video": "https://youtu.be/Pl1uYmoErRo"
-        },
-        {
-          "a": "katana",
-          "b": "kunai",
-          "winner": "katana",
-          "seed": 2489693893,
-          "video": "https://youtu.be/34C9QK7uGJA"
-        }
-      ]
-    }
-  ],
+  "history": [],
   "champion": null,
-  "started": "2026-12-04T23:30:50.356Z",
-  "previousChampion": "axe"
+  "started": "2026-12-07T08:47:48.570Z",
+  "previousChampion": "war_axe"
 }
