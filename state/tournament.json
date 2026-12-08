@@ -13,7 +13,7 @@
     "whip"
   ],
   "round": 8,
-  "matchIndex": 1,
+  "matchIndex": 2,
   "bracket": [
     {
       "a": "spear",
@@ -25,9 +25,9 @@
     {
       "a": "rapier",
       "b": "tomahawk",
-      "winner": null,
-      "seed": null,
-      "video": null
+      "winner": "tomahawk",
+      "seed": 2188931006,
+      "video": "https://youtu.be/aPGNbhFFFpg"
     },
     {
       "a": "halberd",
