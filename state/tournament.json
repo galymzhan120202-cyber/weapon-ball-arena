@@ -1,83 +1,51 @@
 {
-  "n": 41,
-  "id": 41,
+  "n": 42,
+  "id": 42,
   "size": 8,
   "entrants": [
-    "spear",
-    "cleaver",
-    "rapier",
-    "tomahawk",
-    "halberd",
-    "kunai",
+    "flail",
     "chainsaw",
-    "whip"
+    "sword",
+    "boomerang",
+    "trident",
+    "war_axe",
+    "scythe",
+    "cleaver"
   ],
-  "round": 2,
+  "round": 8,
   "matchIndex": 0,
   "bracket": [
     {
-      "a": "cleaver",
-      "b": "halberd",
+      "a": "flail",
+      "b": "chainsaw",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "sword",
+      "b": "boomerang",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "trident",
+      "b": "war_axe",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "scythe",
+      "b": "cleaver",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [
-    {
-      "round": 8,
-      "matches": [
-        {
-          "a": "spear",
-          "b": "cleaver",
-          "winner": "cleaver",
-          "seed": 2205708625,
-          "video": "https://youtu.be/p1Xz_GKq418"
-        },
-        {
-          "a": "rapier",
-          "b": "tomahawk",
-          "winner": "tomahawk",
-          "seed": 2188931006,
-          "video": "https://youtu.be/aPGNbhFFFpg"
-        },
-        {
-          "a": "halberd",
-          "b": "kunai",
-          "winner": "halberd",
-          "seed": 2172153387,
-          "video": "https://youtu.be/evOpGY-3qX0"
-        },
-        {
-          "a": "chainsaw",
-          "b": "whip",
-          "winner": "chainsaw",
-          "seed": 2155375768,
-          "video": "https://youtu.be/43ddVSOL7bc"
-        }
-      ]
-    },
-    {
-      "round": 4,
-      "matches": [
-        {
-          "a": "cleaver",
-          "b": "tomahawk",
-          "winner": "cleaver",
-          "seed": 1018916429,
-          "video": "https://youtu.be/a3dSG5APatk"
-        },
-        {
-          "a": "halberd",
-          "b": "chainsaw",
-          "winner": "halberd",
-          "seed": 1002138810,
-          "video": "https://youtu.be/DTMBhwEkf6Y"
-        }
-      ]
-    }
-  ],
+  "history": [],
   "champion": null,
-  "started": "2026-12-07T08:47:48.570Z",
-  "previousChampion": "war_axe"
+  "started": "2026-12-09T23:26:55.385Z",
+  "previousChampion": "cleaver"
 }
