@@ -12,39 +12,59 @@
     "scythe",
     "cleaver"
   ],
-  "round": 8,
-  "matchIndex": 3,
+  "round": 4,
+  "matchIndex": 0,
   "bracket": [
     {
       "a": "flail",
-      "b": "chainsaw",
-      "winner": "flail",
-      "seed": 2570048048,
-      "video": "https://youtu.be/QO0eXe9Tbwc"
-    },
-    {
-      "a": "sword",
-      "b": "boomerang",
-      "winner": "sword",
-      "seed": 2586825667,
-      "video": "https://youtu.be/MDfsnLjrBS8"
+      "b": "sword",
+      "winner": null,
+      "seed": null,
+      "video": null
     },
     {
       "a": "trident",
-      "b": "war_axe",
-      "winner": "trident",
-      "seed": 2603603286,
-      "video": "https://youtu.be/ojmgnJzdD4c"
-    },
-    {
-      "a": "scythe",
-      "b": "cleaver",
+      "b": "scythe",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [],
+  "history": [
+    {
+      "round": 8,
+      "matches": [
+        {
+          "a": "flail",
+          "b": "chainsaw",
+          "winner": "flail",
+          "seed": 2570048048,
+          "video": "https://youtu.be/QO0eXe9Tbwc"
+        },
+        {
+          "a": "sword",
+          "b": "boomerang",
+          "winner": "sword",
+          "seed": 2586825667,
+          "video": "https://youtu.be/MDfsnLjrBS8"
+        },
+        {
+          "a": "trident",
+          "b": "war_axe",
+          "winner": "trident",
+          "seed": 2603603286,
+          "video": "https://youtu.be/ojmgnJzdD4c"
+        },
+        {
+          "a": "scythe",
+          "b": "cleaver",
+          "winner": "scythe",
+          "seed": 2620380905,
+          "video": "https://youtu.be/f4TqQ92eioA"
+        }
+      ]
+    }
+  ],
   "champion": null,
   "started": "2026-12-09T23:26:55.385Z",
   "previousChampion": "cleaver"
