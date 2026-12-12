@@ -1,83 +1,51 @@
 {
-  "n": 42,
-  "id": 42,
+  "n": 43,
+  "id": 43,
   "size": 8,
   "entrants": [
+    "halberd",
     "flail",
-    "chainsaw",
-    "sword",
-    "boomerang",
-    "trident",
+    "rapier",
+    "claws",
     "war_axe",
-    "scythe",
-    "cleaver"
+    "axe",
+    "warhammer",
+    "dual_daggers"
   ],
-  "round": 2,
+  "round": 8,
   "matchIndex": 0,
   "bracket": [
     {
-      "a": "sword",
-      "b": "trident",
+      "a": "halberd",
+      "b": "flail",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "rapier",
+      "b": "claws",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "war_axe",
+      "b": "axe",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "warhammer",
+      "b": "dual_daggers",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [
-    {
-      "round": 8,
-      "matches": [
-        {
-          "a": "flail",
-          "b": "chainsaw",
-          "winner": "flail",
-          "seed": 2570048048,
-          "video": "https://youtu.be/QO0eXe9Tbwc"
-        },
-        {
-          "a": "sword",
-          "b": "boomerang",
-          "winner": "sword",
-          "seed": 2586825667,
-          "video": "https://youtu.be/MDfsnLjrBS8"
-        },
-        {
-          "a": "trident",
-          "b": "war_axe",
-          "winner": "trident",
-          "seed": 2603603286,
-          "video": "https://youtu.be/ojmgnJzdD4c"
-        },
-        {
-          "a": "scythe",
-          "b": "cleaver",
-          "winner": "scythe",
-          "seed": 2620380905,
-          "video": "https://youtu.be/f4TqQ92eioA"
-        }
-      ]
-    },
-    {
-      "round": 4,
-      "matches": [
-        {
-          "a": "flail",
-          "b": "sword",
-          "winner": "sword",
-          "seed": 3799541940,
-          "video": "https://youtu.be/FCAYDIJCesU"
-        },
-        {
-          "a": "trident",
-          "b": "scythe",
-          "winner": "trident",
-          "seed": 3816319559,
-          "video": "https://youtu.be/472iGprp4CE"
-        }
-      ]
-    }
-  ],
+  "history": [],
   "champion": null,
-  "started": "2026-12-09T23:26:55.385Z",
-  "previousChampion": "cleaver"
+  "started": "2026-12-12T08:25:50.181Z",
+  "previousChampion": "sword"
 }
