@@ -12,19 +12,12 @@
     "scythe",
     "cleaver"
   ],
-  "round": 4,
-  "matchIndex": 1,
+  "round": 2,
+  "matchIndex": 0,
   "bracket": [
     {
-      "a": "flail",
-      "b": "sword",
-      "winner": "sword",
-      "seed": 3799541940,
-      "video": "https://youtu.be/FCAYDIJCesU"
-    },
-    {
-      "a": "trident",
-      "b": "scythe",
+      "a": "sword",
+      "b": "trident",
       "winner": null,
       "seed": null,
       "video": null
@@ -61,6 +54,25 @@
           "winner": "scythe",
           "seed": 2620380905,
           "video": "https://youtu.be/f4TqQ92eioA"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "matches": [
+        {
+          "a": "flail",
+          "b": "sword",
+          "winner": "sword",
+          "seed": 3799541940,
+          "video": "https://youtu.be/FCAYDIJCesU"
+        },
+        {
+          "a": "trident",
+          "b": "scythe",
+          "winner": "trident",
+          "seed": 3816319559,
+          "video": "https://youtu.be/472iGprp4CE"
         }
       ]
     }
