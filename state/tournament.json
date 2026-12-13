@@ -12,39 +12,59 @@
     "warhammer",
     "dual_daggers"
   ],
-  "round": 8,
-  "matchIndex": 3,
+  "round": 4,
+  "matchIndex": 0,
   "bracket": [
     {
       "a": "halberd",
-      "b": "flail",
-      "winner": "halberd",
-      "seed": 3821839635,
-      "video": "https://youtu.be/3l5owou_WRU"
-    },
-    {
-      "a": "rapier",
-      "b": "claws",
-      "winner": "rapier",
-      "seed": 3805062016,
-      "video": "https://youtu.be/gsQ6s5JF--s"
+      "b": "rapier",
+      "winner": null,
+      "seed": null,
+      "video": null
     },
     {
       "a": "war_axe",
-      "b": "axe",
-      "winner": "war_axe",
-      "seed": 3855394873,
-      "video": "https://youtu.be/fpygq8SYBHw"
-    },
-    {
-      "a": "warhammer",
-      "b": "dual_daggers",
+      "b": "warhammer",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [],
+  "history": [
+    {
+      "round": 8,
+      "matches": [
+        {
+          "a": "halberd",
+          "b": "flail",
+          "winner": "halberd",
+          "seed": 3821839635,
+          "video": "https://youtu.be/3l5owou_WRU"
+        },
+        {
+          "a": "rapier",
+          "b": "claws",
+          "winner": "rapier",
+          "seed": 3805062016,
+          "video": "https://youtu.be/gsQ6s5JF--s"
+        },
+        {
+          "a": "war_axe",
+          "b": "axe",
+          "winner": "war_axe",
+          "seed": 3855394873,
+          "video": "https://youtu.be/fpygq8SYBHw"
+        },
+        {
+          "a": "warhammer",
+          "b": "dual_daggers",
+          "winner": "warhammer",
+          "seed": 3838617254,
+          "video": "https://youtu.be/l-XTJ9_8rao"
+        }
+      ]
+    }
+  ],
   "champion": null,
   "started": "2026-12-12T08:25:50.181Z",
   "previousChampion": "sword"
