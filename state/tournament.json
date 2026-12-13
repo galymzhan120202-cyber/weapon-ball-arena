@@ -13,14 +13,14 @@
     "dual_daggers"
   ],
   "round": 4,
-  "matchIndex": 0,
+  "matchIndex": 1,
   "bracket": [
     {
       "a": "halberd",
       "b": "rapier",
-      "winner": null,
-      "seed": null,
-      "video": null
+      "winner": "rapier",
+      "seed": 1292125047,
+      "video": "https://youtu.be/EHyJN3MNMSI"
     },
     {
       "a": "war_axe",
