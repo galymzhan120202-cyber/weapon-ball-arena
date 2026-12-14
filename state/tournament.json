@@ -1,83 +1,51 @@
 {
-  "n": 43,
-  "id": 43,
+  "n": 44,
+  "id": 44,
   "size": 8,
   "entrants": [
-    "halberd",
-    "flail",
-    "rapier",
-    "claws",
-    "war_axe",
+    "cleaver",
     "axe",
-    "warhammer",
-    "dual_daggers"
+    "dual_daggers",
+    "nunchaku",
+    "shuriken",
+    "hammer",
+    "kunai",
+    "halberd"
   ],
-  "round": 2,
+  "round": 8,
   "matchIndex": 0,
   "bracket": [
     {
-      "a": "rapier",
-      "b": "war_axe",
+      "a": "cleaver",
+      "b": "axe",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "dual_daggers",
+      "b": "nunchaku",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "shuriken",
+      "b": "hammer",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "kunai",
+      "b": "halberd",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [
-    {
-      "round": 8,
-      "matches": [
-        {
-          "a": "halberd",
-          "b": "flail",
-          "winner": "halberd",
-          "seed": 3821839635,
-          "video": "https://youtu.be/3l5owou_WRU"
-        },
-        {
-          "a": "rapier",
-          "b": "claws",
-          "winner": "rapier",
-          "seed": 3805062016,
-          "video": "https://youtu.be/gsQ6s5JF--s"
-        },
-        {
-          "a": "war_axe",
-          "b": "axe",
-          "winner": "war_axe",
-          "seed": 3855394873,
-          "video": "https://youtu.be/fpygq8SYBHw"
-        },
-        {
-          "a": "warhammer",
-          "b": "dual_daggers",
-          "winner": "warhammer",
-          "seed": 3838617254,
-          "video": "https://youtu.be/l-XTJ9_8rao"
-        }
-      ]
-    },
-    {
-      "round": 4,
-      "matches": [
-        {
-          "a": "halberd",
-          "b": "rapier",
-          "winner": "rapier",
-          "seed": 1292125047,
-          "video": "https://youtu.be/EHyJN3MNMSI"
-        },
-        {
-          "a": "war_axe",
-          "b": "warhammer",
-          "winner": "war_axe",
-          "seed": 1275347428,
-          "video": "https://youtu.be/pyYkArcWCis"
-        }
-      ]
-    }
-  ],
+  "history": [],
   "champion": null,
-  "started": "2026-12-12T08:25:50.181Z",
-  "previousChampion": "sword"
+  "started": "2026-12-14T14:45:06.053Z",
+  "previousChampion": "rapier"
 }
