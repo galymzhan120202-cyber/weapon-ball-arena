@@ -12,19 +12,12 @@
     "warhammer",
     "dual_daggers"
   ],
-  "round": 4,
-  "matchIndex": 1,
+  "round": 2,
+  "matchIndex": 0,
   "bracket": [
     {
-      "a": "halberd",
-      "b": "rapier",
-      "winner": "rapier",
-      "seed": 1292125047,
-      "video": "https://youtu.be/EHyJN3MNMSI"
-    },
-    {
-      "a": "war_axe",
-      "b": "warhammer",
+      "a": "rapier",
+      "b": "war_axe",
       "winner": null,
       "seed": null,
       "video": null
@@ -61,6 +54,25 @@
           "winner": "warhammer",
           "seed": 3838617254,
           "video": "https://youtu.be/l-XTJ9_8rao"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "matches": [
+        {
+          "a": "halberd",
+          "b": "rapier",
+          "winner": "rapier",
+          "seed": 1292125047,
+          "video": "https://youtu.be/EHyJN3MNMSI"
+        },
+        {
+          "a": "war_axe",
+          "b": "warhammer",
+          "winner": "war_axe",
+          "seed": 1275347428,
+          "video": "https://youtu.be/pyYkArcWCis"
         }
       ]
     }
