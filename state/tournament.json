@@ -13,14 +13,14 @@
     "dual_daggers"
   ],
   "round": 8,
-  "matchIndex": 0,
+  "matchIndex": 1,
   "bracket": [
     {
       "a": "dagger",
       "b": "kunai",
-      "winner": null,
-      "seed": null,
-      "video": null
+      "winner": "dagger",
+      "seed": 340916397,
+      "video": "https://youtu.be/JBBEM2pkHs4"
     },
     {
       "a": "chainsaw",
