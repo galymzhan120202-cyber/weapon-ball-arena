@@ -13,14 +13,14 @@
     "halberd"
   ],
   "round": 4,
-  "matchIndex": 0,
+  "matchIndex": 1,
   "bracket": [
     {
       "a": "cleaver",
       "b": "dual_daggers",
-      "winner": null,
-      "seed": null,
-      "video": null
+      "winner": "cleaver",
+      "seed": 2110604262,
+      "video": "https://youtu.be/EiZzxITAqVQ"
     },
     {
       "a": "shuriken",
