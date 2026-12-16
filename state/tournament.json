@@ -12,39 +12,59 @@
     "kunai",
     "halberd"
   ],
-  "round": 8,
-  "matchIndex": 3,
+  "round": 4,
+  "matchIndex": 0,
   "bracket": [
     {
       "a": "cleaver",
-      "b": "axe",
-      "winner": "cleaver",
-      "seed": 2102378714,
-      "video": "https://youtu.be/NmwLan78DAI"
-    },
-    {
-      "a": "dual_daggers",
-      "b": "nunchaku",
-      "winner": "dual_daggers",
-      "seed": 2119156333,
-      "video": "https://youtu.be/o4QnFax6vsg"
+      "b": "dual_daggers",
+      "winner": null,
+      "seed": null,
+      "video": null
     },
     {
       "a": "shuriken",
-      "b": "hammer",
-      "winner": "shuriken",
-      "seed": 2068823476,
-      "video": "https://youtu.be/k-kxs6X5Jko"
-    },
-    {
-      "a": "kunai",
-      "b": "halberd",
+      "b": "kunai",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [],
+  "history": [
+    {
+      "round": 8,
+      "matches": [
+        {
+          "a": "cleaver",
+          "b": "axe",
+          "winner": "cleaver",
+          "seed": 2102378714,
+          "video": "https://youtu.be/NmwLan78DAI"
+        },
+        {
+          "a": "dual_daggers",
+          "b": "nunchaku",
+          "winner": "dual_daggers",
+          "seed": 2119156333,
+          "video": "https://youtu.be/o4QnFax6vsg"
+        },
+        {
+          "a": "shuriken",
+          "b": "hammer",
+          "winner": "shuriken",
+          "seed": 2068823476,
+          "video": "https://youtu.be/k-kxs6X5Jko"
+        },
+        {
+          "a": "kunai",
+          "b": "halberd",
+          "winner": "kunai",
+          "seed": 2085601095,
+          "video": "https://youtu.be/GYaq0xQJH5Q"
+        }
+      ]
+    }
+  ],
   "champion": null,
   "started": "2026-12-14T14:45:06.053Z",
   "previousChampion": "rapier"
