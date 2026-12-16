@@ -12,19 +12,12 @@
     "kunai",
     "halberd"
   ],
-  "round": 4,
-  "matchIndex": 1,
+  "round": 2,
+  "matchIndex": 0,
   "bracket": [
     {
       "a": "cleaver",
-      "b": "dual_daggers",
-      "winner": "cleaver",
-      "seed": 2110604262,
-      "video": "https://youtu.be/EiZzxITAqVQ"
-    },
-    {
-      "a": "shuriken",
-      "b": "kunai",
+      "b": "shuriken",
       "winner": null,
       "seed": null,
       "video": null
@@ -61,6 +54,25 @@
           "winner": "kunai",
           "seed": 2085601095,
           "video": "https://youtu.be/GYaq0xQJH5Q"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "matches": [
+        {
+          "a": "cleaver",
+          "b": "dual_daggers",
+          "winner": "cleaver",
+          "seed": 2110604262,
+          "video": "https://youtu.be/EiZzxITAqVQ"
+        },
+        {
+          "a": "shuriken",
+          "b": "kunai",
+          "winner": "shuriken",
+          "seed": 2127381881,
+          "video": "https://youtu.be/Oy6gmfpqXj4"
         }
       ]
     }
