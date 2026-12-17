@@ -12,39 +12,59 @@
     "mace",
     "dual_daggers"
   ],
-  "round": 8,
-  "matchIndex": 3,
+  "round": 4,
+  "matchIndex": 0,
   "bracket": [
     {
       "a": "dagger",
-      "b": "kunai",
-      "winner": "dagger",
-      "seed": 340916397,
-      "video": "https://youtu.be/JBBEM2pkHs4"
+      "b": "chainsaw",
+      "winner": null,
+      "seed": null,
+      "video": null
     },
     {
-      "a": "chainsaw",
-      "b": "war_axe",
-      "winner": "chainsaw",
-      "seed": 324138778,
-      "video": "https://youtu.be/Ot-CLctdbIQ"
-    },
-    {
-      "a": "hammer",
-      "b": "warhammer",
-      "winner": "warhammer",
-      "seed": 307361159,
-      "video": "https://youtu.be/6OEUI7Fmf2c"
-    },
-    {
-      "a": "mace",
-      "b": "dual_daggers",
+      "a": "warhammer",
+      "b": "mace",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [],
+  "history": [
+    {
+      "round": 8,
+      "matches": [
+        {
+          "a": "dagger",
+          "b": "kunai",
+          "winner": "dagger",
+          "seed": 340916397,
+          "video": "https://youtu.be/JBBEM2pkHs4"
+        },
+        {
+          "a": "chainsaw",
+          "b": "war_axe",
+          "winner": "chainsaw",
+          "seed": 324138778,
+          "video": "https://youtu.be/Ot-CLctdbIQ"
+        },
+        {
+          "a": "hammer",
+          "b": "warhammer",
+          "winner": "warhammer",
+          "seed": 307361159,
+          "video": "https://youtu.be/6OEUI7Fmf2c"
+        },
+        {
+          "a": "mace",
+          "b": "dual_daggers",
+          "winner": "mace",
+          "seed": 290583540,
+          "video": "https://youtu.be/M-_ad2JnBA4"
+        }
+      ]
+    }
+  ],
   "champion": null,
   "started": "2026-12-16T18:56:12.401Z",
   "previousChampion": "cleaver"
