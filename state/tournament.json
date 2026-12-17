@@ -13,7 +13,7 @@
     "dual_daggers"
   ],
   "round": 8,
-  "matchIndex": 1,
+  "matchIndex": 2,
   "bracket": [
     {
       "a": "dagger",
@@ -25,9 +25,9 @@
     {
       "a": "chainsaw",
       "b": "war_axe",
-      "winner": null,
-      "seed": null,
-      "video": null
+      "winner": "chainsaw",
+      "seed": 324138778,
+      "video": "https://youtu.be/Ot-CLctdbIQ"
     },
     {
       "a": "hammer",
