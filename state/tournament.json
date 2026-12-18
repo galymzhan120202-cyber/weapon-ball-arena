@@ -1,83 +1,51 @@
 {
-  "n": 45,
-  "id": 45,
+  "n": 46,
+  "id": 46,
   "size": 8,
   "entrants": [
-    "dagger",
-    "kunai",
-    "chainsaw",
-    "war_axe",
+    "spear",
+    "katana",
+    "mace",
+    "cleaver",
     "hammer",
     "warhammer",
-    "mace",
-    "dual_daggers"
+    "staff",
+    "war_axe"
   ],
-  "round": 2,
+  "round": 8,
   "matchIndex": 0,
   "bracket": [
     {
-      "a": "chainsaw",
+      "a": "spear",
+      "b": "katana",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "mace",
+      "b": "cleaver",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "hammer",
       "b": "warhammer",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "staff",
+      "b": "war_axe",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [
-    {
-      "round": 8,
-      "matches": [
-        {
-          "a": "dagger",
-          "b": "kunai",
-          "winner": "dagger",
-          "seed": 340916397,
-          "video": "https://youtu.be/JBBEM2pkHs4"
-        },
-        {
-          "a": "chainsaw",
-          "b": "war_axe",
-          "winner": "chainsaw",
-          "seed": 324138778,
-          "video": "https://youtu.be/Ot-CLctdbIQ"
-        },
-        {
-          "a": "hammer",
-          "b": "warhammer",
-          "winner": "warhammer",
-          "seed": 307361159,
-          "video": "https://youtu.be/6OEUI7Fmf2c"
-        },
-        {
-          "a": "mace",
-          "b": "dual_daggers",
-          "winner": "mace",
-          "seed": 290583540,
-          "video": "https://youtu.be/M-_ad2JnBA4"
-        }
-      ]
-    },
-    {
-      "round": 4,
-      "matches": [
-        {
-          "a": "dagger",
-          "b": "chainsaw",
-          "winner": "chainsaw",
-          "seed": 1569285297,
-          "video": "https://youtu.be/Cc_YSMetKdI"
-        },
-        {
-          "a": "warhammer",
-          "b": "mace",
-          "winner": "warhammer",
-          "seed": 1552507678,
-          "video": "https://youtu.be/m4d6UL1GkjE"
-        }
-      ]
-    }
-  ],
+  "history": [],
   "champion": null,
-  "started": "2026-12-16T18:56:12.401Z",
-  "previousChampion": "cleaver"
+  "started": "2026-12-18T20:47:50.756Z",
+  "previousChampion": "warhammer"
 }
