@@ -12,19 +12,12 @@
     "mace",
     "dual_daggers"
   ],
-  "round": 4,
-  "matchIndex": 1,
+  "round": 2,
+  "matchIndex": 0,
   "bracket": [
     {
-      "a": "dagger",
-      "b": "chainsaw",
-      "winner": "chainsaw",
-      "seed": 1569285297,
-      "video": "https://youtu.be/Cc_YSMetKdI"
-    },
-    {
-      "a": "warhammer",
-      "b": "mace",
+      "a": "chainsaw",
+      "b": "warhammer",
       "winner": null,
       "seed": null,
       "video": null
@@ -61,6 +54,25 @@
           "winner": "mace",
           "seed": 290583540,
           "video": "https://youtu.be/M-_ad2JnBA4"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "matches": [
+        {
+          "a": "dagger",
+          "b": "chainsaw",
+          "winner": "chainsaw",
+          "seed": 1569285297,
+          "video": "https://youtu.be/Cc_YSMetKdI"
+        },
+        {
+          "a": "warhammer",
+          "b": "mace",
+          "winner": "warhammer",
+          "seed": 1552507678,
+          "video": "https://youtu.be/m4d6UL1GkjE"
         }
       ]
     }
