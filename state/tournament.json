@@ -1,83 +1,51 @@
 {
-  "n": 46,
-  "id": 46,
+  "n": 47,
+  "id": 47,
   "size": 8,
   "entrants": [
-    "spear",
-    "katana",
-    "mace",
-    "cleaver",
-    "hammer",
-    "warhammer",
-    "staff",
-    "war_axe"
+    "chainsaw",
+    "axe",
+    "whip",
+    "pistol",
+    "halberd",
+    "flail",
+    "claws",
+    "shuriken"
   ],
-  "round": 2,
+  "round": 8,
   "matchIndex": 0,
   "bracket": [
     {
-      "a": "katana",
-      "b": "warhammer",
+      "a": "chainsaw",
+      "b": "axe",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "whip",
+      "b": "pistol",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "halberd",
+      "b": "flail",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "claws",
+      "b": "shuriken",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [
-    {
-      "round": 8,
-      "matches": [
-        {
-          "a": "spear",
-          "b": "katana",
-          "winner": "katana",
-          "seed": 3108670172,
-          "video": "https://youtu.be/PdE1sS4BQhQ"
-        },
-        {
-          "a": "mace",
-          "b": "cleaver",
-          "winner": "cleaver",
-          "seed": 3125447791,
-          "video": "https://youtu.be/kGR8iRsfnSA"
-        },
-        {
-          "a": "hammer",
-          "b": "warhammer",
-          "winner": "warhammer",
-          "seed": 3142225410,
-          "video": "https://youtu.be/BK2SsJBWt5A"
-        },
-        {
-          "a": "staff",
-          "b": "war_axe",
-          "winner": "staff",
-          "seed": 3159003029,
-          "video": "https://youtu.be/K7tjr4CWmM0"
-        }
-      ]
-    },
-    {
-      "round": 4,
-      "matches": [
-        {
-          "a": "katana",
-          "b": "cleaver",
-          "winner": "katana",
-          "seed": 3451944968,
-          "video": "https://youtu.be/GKUz27iYjFY"
-        },
-        {
-          "a": "warhammer",
-          "b": "staff",
-          "winner": "warhammer",
-          "seed": 3468722587,
-          "video": "https://youtu.be/0WQ83meIfvk"
-        }
-      ]
-    }
-  ],
+  "history": [],
   "champion": null,
-  "started": "2026-12-18T20:47:50.756Z",
-  "previousChampion": "warhammer"
+  "started": "2026-12-21T06:04:38.511Z",
+  "previousChampion": "katana"
 }
