@@ -13,7 +13,7 @@
     "shuriken"
   ],
   "round": 8,
-  "matchIndex": 2,
+  "matchIndex": 3,
   "bracket": [
     {
       "a": "chainsaw",
@@ -32,9 +32,9 @@
     {
       "a": "halberd",
       "b": "flail",
-      "winner": null,
-      "seed": null,
-      "video": null
+      "winner": "flail",
+      "seed": 2315520901,
+      "video": "https://youtu.be/CO2YW8YYbmI"
     },
     {
       "a": "claws",
