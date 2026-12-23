@@ -12,19 +12,12 @@
     "claws",
     "shuriken"
   ],
-  "round": 4,
-  "matchIndex": 1,
+  "round": 2,
+  "matchIndex": 0,
   "bracket": [
     {
       "a": "chainsaw",
-      "b": "pistol",
-      "winner": "chainsaw",
-      "seed": 2656474571,
-      "video": "https://youtu.be/COEFnAAGzoA"
-    },
-    {
-      "a": "flail",
-      "b": "shuriken",
+      "b": "flail",
       "winner": null,
       "seed": null,
       "video": null
@@ -61,6 +54,25 @@
           "winner": "shuriken",
           "seed": 2298743282,
           "video": "https://youtu.be/Dsh57SGvRKU"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "matches": [
+        {
+          "a": "chainsaw",
+          "b": "pistol",
+          "winner": "chainsaw",
+          "seed": 2656474571,
+          "video": "https://youtu.be/COEFnAAGzoA"
+        },
+        {
+          "a": "flail",
+          "b": "shuriken",
+          "winner": "flail",
+          "seed": 2639696952,
+          "video": "https://youtu.be/trV8jHWiQLE"
         }
       ]
     }
