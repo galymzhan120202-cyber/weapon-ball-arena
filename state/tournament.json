@@ -12,39 +12,59 @@
     "tomahawk",
     "rapier"
   ],
-  "round": 8,
-  "matchIndex": 3,
+  "round": 4,
+  "matchIndex": 0,
   "bracket": [
     {
       "a": "sword",
-      "b": "dual_daggers",
-      "winner": "sword",
-      "seed": 3959468038,
-      "video": "https://youtu.be/zfWrEr5YBiE"
-    },
-    {
-      "a": "boomerang",
-      "b": "spear",
-      "winner": "boomerang",
-      "seed": 3976245657,
-      "video": "https://youtu.be/nokuiX28pE8"
+      "b": "boomerang",
+      "winner": null,
+      "seed": null,
+      "video": null
     },
     {
       "a": "pistol",
-      "b": "staff",
-      "winner": "pistol",
-      "seed": 3925912800,
-      "video": "https://youtu.be/sbS3SBCnvYg"
-    },
-    {
-      "a": "tomahawk",
       "b": "rapier",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [],
+  "history": [
+    {
+      "round": 8,
+      "matches": [
+        {
+          "a": "sword",
+          "b": "dual_daggers",
+          "winner": "sword",
+          "seed": 3959468038,
+          "video": "https://youtu.be/zfWrEr5YBiE"
+        },
+        {
+          "a": "boomerang",
+          "b": "spear",
+          "winner": "boomerang",
+          "seed": 3976245657,
+          "video": "https://youtu.be/nokuiX28pE8"
+        },
+        {
+          "a": "pistol",
+          "b": "staff",
+          "winner": "pistol",
+          "seed": 3925912800,
+          "video": "https://youtu.be/sbS3SBCnvYg"
+        },
+        {
+          "a": "tomahawk",
+          "b": "rapier",
+          "winner": "rapier",
+          "seed": 3942690419,
+          "video": "https://youtu.be/C9gHFDWbcRc"
+        }
+      ]
+    }
+  ],
   "champion": null,
   "started": "2026-12-23T15:47:39.360Z",
   "previousChampion": "flail"
