@@ -1,83 +1,51 @@
 {
-  "n": 48,
-  "id": 48,
+  "n": 49,
+  "id": 49,
   "size": 8,
   "entrants": [
-    "sword",
-    "dual_daggers",
-    "boomerang",
-    "spear",
+    "kunai",
+    "katana",
+    "hammer",
     "pistol",
-    "staff",
-    "tomahawk",
-    "rapier"
+    "shuriken",
+    "mace",
+    "axe",
+    "halberd"
   ],
-  "round": 2,
+  "round": 8,
   "matchIndex": 0,
   "bracket": [
     {
-      "a": "boomerang",
+      "a": "kunai",
+      "b": "katana",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "hammer",
       "b": "pistol",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "shuriken",
+      "b": "mace",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "axe",
+      "b": "halberd",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [
-    {
-      "round": 8,
-      "matches": [
-        {
-          "a": "sword",
-          "b": "dual_daggers",
-          "winner": "sword",
-          "seed": 3959468038,
-          "video": "https://youtu.be/zfWrEr5YBiE"
-        },
-        {
-          "a": "boomerang",
-          "b": "spear",
-          "winner": "boomerang",
-          "seed": 3976245657,
-          "video": "https://youtu.be/nokuiX28pE8"
-        },
-        {
-          "a": "pistol",
-          "b": "staff",
-          "winner": "pistol",
-          "seed": 3925912800,
-          "video": "https://youtu.be/sbS3SBCnvYg"
-        },
-        {
-          "a": "tomahawk",
-          "b": "rapier",
-          "winner": "rapier",
-          "seed": 3942690419,
-          "video": "https://youtu.be/C9gHFDWbcRc"
-        }
-      ]
-    },
-    {
-      "round": 4,
-      "matches": [
-        {
-          "a": "sword",
-          "b": "boomerang",
-          "winner": "boomerang",
-          "seed": 4121842938,
-          "video": "https://youtu.be/-hYPaV-ts2I"
-        },
-        {
-          "a": "pistol",
-          "b": "rapier",
-          "winner": "pistol",
-          "seed": 4138620557,
-          "video": "https://youtu.be/dSsXRBH-msw"
-        }
-      ]
-    }
-  ],
+  "history": [],
   "champion": null,
-  "started": "2026-12-23T15:47:39.360Z",
-  "previousChampion": "flail"
+  "started": "2026-12-25T21:34:31.778Z",
+  "previousChampion": "boomerang"
 }
