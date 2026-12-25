@@ -12,19 +12,12 @@
     "tomahawk",
     "rapier"
   ],
-  "round": 4,
-  "matchIndex": 1,
+  "round": 2,
+  "matchIndex": 0,
   "bracket": [
     {
-      "a": "sword",
-      "b": "boomerang",
-      "winner": "boomerang",
-      "seed": 4121842938,
-      "video": "https://youtu.be/-hYPaV-ts2I"
-    },
-    {
-      "a": "pistol",
-      "b": "rapier",
+      "a": "boomerang",
+      "b": "pistol",
       "winner": null,
       "seed": null,
       "video": null
@@ -61,6 +54,25 @@
           "winner": "rapier",
           "seed": 3942690419,
           "video": "https://youtu.be/C9gHFDWbcRc"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "matches": [
+        {
+          "a": "sword",
+          "b": "boomerang",
+          "winner": "boomerang",
+          "seed": 4121842938,
+          "video": "https://youtu.be/-hYPaV-ts2I"
+        },
+        {
+          "a": "pistol",
+          "b": "rapier",
+          "winner": "pistol",
+          "seed": 4138620557,
+          "video": "https://youtu.be/dSsXRBH-msw"
         }
       ]
     }
