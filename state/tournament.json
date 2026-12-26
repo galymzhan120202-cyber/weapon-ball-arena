@@ -13,7 +13,7 @@
     "halberd"
   ],
   "round": 8,
-  "matchIndex": 2,
+  "matchIndex": 3,
   "bracket": [
     {
       "a": "kunai",
@@ -32,9 +32,9 @@
     {
       "a": "shuriken",
       "b": "mace",
-      "winner": null,
-      "seed": null,
-      "video": null
+      "winner": "shuriken",
+      "seed": 3739048835,
+      "video": "https://youtu.be/2R_Baom1SBs"
     },
     {
       "a": "axe",
