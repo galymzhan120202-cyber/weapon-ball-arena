@@ -13,14 +13,14 @@
     "halberd"
   ],
   "round": 8,
-  "matchIndex": 0,
+  "matchIndex": 1,
   "bracket": [
     {
       "a": "kunai",
       "b": "katana",
-      "winner": null,
-      "seed": null,
-      "video": null
+      "winner": "kunai",
+      "seed": 3772604073,
+      "video": "https://youtu.be/nhQfmaeKaKs"
     },
     {
       "a": "hammer",
