@@ -12,39 +12,59 @@
     "axe",
     "halberd"
   ],
-  "round": 8,
-  "matchIndex": 3,
+  "round": 4,
+  "matchIndex": 0,
   "bracket": [
     {
       "a": "kunai",
-      "b": "katana",
-      "winner": "kunai",
-      "seed": 3772604073,
-      "video": "https://youtu.be/nhQfmaeKaKs"
-    },
-    {
-      "a": "hammer",
-      "b": "pistol",
-      "winner": "hammer",
-      "seed": 3755826454,
-      "video": "https://youtu.be/DcENU856eXA"
+      "b": "hammer",
+      "winner": null,
+      "seed": null,
+      "video": null
     },
     {
       "a": "shuriken",
-      "b": "mace",
-      "winner": "shuriken",
-      "seed": 3739048835,
-      "video": "https://youtu.be/2R_Baom1SBs"
-    },
-    {
-      "a": "axe",
       "b": "halberd",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [],
+  "history": [
+    {
+      "round": 8,
+      "matches": [
+        {
+          "a": "kunai",
+          "b": "katana",
+          "winner": "kunai",
+          "seed": 3772604073,
+          "video": "https://youtu.be/nhQfmaeKaKs"
+        },
+        {
+          "a": "hammer",
+          "b": "pistol",
+          "winner": "hammer",
+          "seed": 3755826454,
+          "video": "https://youtu.be/DcENU856eXA"
+        },
+        {
+          "a": "shuriken",
+          "b": "mace",
+          "winner": "shuriken",
+          "seed": 3739048835,
+          "video": "https://youtu.be/2R_Baom1SBs"
+        },
+        {
+          "a": "axe",
+          "b": "halberd",
+          "winner": "halberd",
+          "seed": 3722271216,
+          "video": "https://youtu.be/5hpx0qLmcQw"
+        }
+      ]
+    }
+  ],
   "champion": null,
   "started": "2026-12-25T21:34:31.778Z",
   "previousChampion": "boomerang"
