@@ -12,19 +12,12 @@
     "axe",
     "halberd"
   ],
-  "round": 4,
-  "matchIndex": 1,
+  "round": 2,
+  "matchIndex": 0,
   "bracket": [
     {
-      "a": "kunai",
-      "b": "hammer",
-      "winner": "hammer",
-      "seed": 27969013,
-      "video": "https://youtu.be/hhma2y__IiI"
-    },
-    {
-      "a": "shuriken",
-      "b": "halberd",
+      "a": "hammer",
+      "b": "shuriken",
       "winner": null,
       "seed": null,
       "video": null
@@ -61,6 +54,25 @@
           "winner": "halberd",
           "seed": 3722271216,
           "video": "https://youtu.be/5hpx0qLmcQw"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "matches": [
+        {
+          "a": "kunai",
+          "b": "hammer",
+          "winner": "hammer",
+          "seed": 27969013,
+          "video": "https://youtu.be/hhma2y__IiI"
+        },
+        {
+          "a": "shuriken",
+          "b": "halberd",
+          "winner": "shuriken",
+          "seed": 11191394,
+          "video": "https://youtu.be/sD30B4Lq9BQ"
         }
       ]
     }
