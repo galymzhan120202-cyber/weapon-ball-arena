@@ -1,83 +1,51 @@
 {
-  "n": 49,
-  "id": 49,
+  "n": 50,
+  "id": 50,
   "size": 8,
   "entrants": [
-    "kunai",
-    "katana",
+    "spear",
+    "chainsaw",
+    "scythe",
+    "cleaver",
     "hammer",
-    "pistol",
-    "shuriken",
-    "mace",
-    "axe",
-    "halberd"
+    "rapier",
+    "flail",
+    "war_axe"
   ],
-  "round": 2,
+  "round": 8,
   "matchIndex": 0,
   "bracket": [
     {
+      "a": "spear",
+      "b": "chainsaw",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "scythe",
+      "b": "cleaver",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
       "a": "hammer",
-      "b": "shuriken",
+      "b": "rapier",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "flail",
+      "b": "war_axe",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [
-    {
-      "round": 8,
-      "matches": [
-        {
-          "a": "kunai",
-          "b": "katana",
-          "winner": "kunai",
-          "seed": 3772604073,
-          "video": "https://youtu.be/nhQfmaeKaKs"
-        },
-        {
-          "a": "hammer",
-          "b": "pistol",
-          "winner": "hammer",
-          "seed": 3755826454,
-          "video": "https://youtu.be/DcENU856eXA"
-        },
-        {
-          "a": "shuriken",
-          "b": "mace",
-          "winner": "shuriken",
-          "seed": 3739048835,
-          "video": "https://youtu.be/2R_Baom1SBs"
-        },
-        {
-          "a": "axe",
-          "b": "halberd",
-          "winner": "halberd",
-          "seed": 3722271216,
-          "video": "https://youtu.be/5hpx0qLmcQw"
-        }
-      ]
-    },
-    {
-      "round": 4,
-      "matches": [
-        {
-          "a": "kunai",
-          "b": "hammer",
-          "winner": "hammer",
-          "seed": 27969013,
-          "video": "https://youtu.be/hhma2y__IiI"
-        },
-        {
-          "a": "shuriken",
-          "b": "halberd",
-          "winner": "shuriken",
-          "seed": 11191394,
-          "video": "https://youtu.be/sD30B4Lq9BQ"
-        }
-      ]
-    }
-  ],
+  "history": [],
   "champion": null,
-  "started": "2026-12-25T21:34:31.778Z",
-  "previousChampion": "boomerang"
+  "started": "2026-12-28T07:14:57.271Z",
+  "previousChampion": "shuriken"
 }
