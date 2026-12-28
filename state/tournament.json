@@ -13,14 +13,14 @@
     "war_axe"
   ],
   "round": 8,
-  "matchIndex": 0,
+  "matchIndex": 1,
   "bracket": [
     {
       "a": "spear",
       "b": "chainsaw",
-      "winner": null,
-      "seed": null,
-      "video": null
+      "winner": "chainsaw",
+      "seed": 4226417455,
+      "video": "https://youtu.be/b_nWspjJrx0"
     },
     {
       "a": "scythe",
