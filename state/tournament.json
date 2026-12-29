@@ -12,39 +12,59 @@
     "flail",
     "war_axe"
   ],
-  "round": 8,
-  "matchIndex": 3,
+  "round": 4,
+  "matchIndex": 0,
   "bracket": [
     {
-      "a": "spear",
-      "b": "chainsaw",
-      "winner": "chainsaw",
-      "seed": 4226417455,
-      "video": "https://youtu.be/b_nWspjJrx0"
-    },
-    {
-      "a": "scythe",
+      "a": "chainsaw",
       "b": "cleaver",
-      "winner": "cleaver",
-      "seed": 4209639836,
-      "video": "https://youtu.be/UHWBYRAv6iQ"
+      "winner": null,
+      "seed": null,
+      "video": null
     },
     {
       "a": "hammer",
-      "b": "rapier",
-      "winner": "hammer",
-      "seed": 4259972693,
-      "video": "https://youtu.be/xMHAJAILTls"
-    },
-    {
-      "a": "flail",
-      "b": "war_axe",
+      "b": "flail",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [],
+  "history": [
+    {
+      "round": 8,
+      "matches": [
+        {
+          "a": "spear",
+          "b": "chainsaw",
+          "winner": "chainsaw",
+          "seed": 4226417455,
+          "video": "https://youtu.be/b_nWspjJrx0"
+        },
+        {
+          "a": "scythe",
+          "b": "cleaver",
+          "winner": "cleaver",
+          "seed": 4209639836,
+          "video": "https://youtu.be/UHWBYRAv6iQ"
+        },
+        {
+          "a": "hammer",
+          "b": "rapier",
+          "winner": "hammer",
+          "seed": 4259972693,
+          "video": "https://youtu.be/xMHAJAILTls"
+        },
+        {
+          "a": "flail",
+          "b": "war_axe",
+          "winner": "flail",
+          "seed": 4243195074,
+          "video": "https://youtu.be/he88fCJfYzg"
+        }
+      ]
+    }
+  ],
   "champion": null,
   "started": "2026-12-28T07:14:57.271Z",
   "previousChampion": "shuriken"
