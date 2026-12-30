@@ -13,14 +13,14 @@
     "spear"
   ],
   "round": 8,
-  "matchIndex": 0,
+  "matchIndex": 1,
   "bracket": [
     {
       "a": "chainsaw",
       "b": "warhammer",
-      "winner": null,
-      "seed": null,
-      "video": null
+      "winner": "chainsaw",
+      "seed": 1748802604,
+      "video": "https://youtu.be/IhvV6Vu4ah8"
     },
     {
       "a": "cleaver",
