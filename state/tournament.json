@@ -12,18 +12,11 @@
     "flail",
     "war_axe"
   ],
-  "round": 4,
-  "matchIndex": 1,
+  "round": 2,
+  "matchIndex": 0,
   "bracket": [
     {
-      "a": "chainsaw",
-      "b": "cleaver",
-      "winner": "cleaver",
-      "seed": 2634437339,
-      "video": "https://youtu.be/8zDHYB9jPvc"
-    },
-    {
-      "a": "hammer",
+      "a": "cleaver",
       "b": "flail",
       "winner": null,
       "seed": null,
@@ -61,6 +54,25 @@
           "winner": "flail",
           "seed": 4243195074,
           "video": "https://youtu.be/he88fCJfYzg"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "matches": [
+        {
+          "a": "chainsaw",
+          "b": "cleaver",
+          "winner": "cleaver",
+          "seed": 2634437339,
+          "video": "https://youtu.be/8zDHYB9jPvc"
+        },
+        {
+          "a": "hammer",
+          "b": "flail",
+          "winner": "flail",
+          "seed": 2617659720,
+          "video": "https://youtu.be/8ZIzwXcZDZY"
         }
       ]
     }
