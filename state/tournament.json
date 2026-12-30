@@ -1,83 +1,51 @@
 {
-  "n": 50,
-  "id": 50,
+  "n": 51,
+  "id": 51,
   "size": 8,
   "entrants": [
-    "spear",
     "chainsaw",
-    "scythe",
+    "warhammer",
     "cleaver",
-    "hammer",
-    "rapier",
-    "flail",
-    "war_axe"
+    "dual_daggers",
+    "nunchaku",
+    "pistol",
+    "dagger",
+    "spear"
   ],
-  "round": 2,
+  "round": 8,
   "matchIndex": 0,
   "bracket": [
     {
+      "a": "chainsaw",
+      "b": "warhammer",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
       "a": "cleaver",
-      "b": "flail",
+      "b": "dual_daggers",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "nunchaku",
+      "b": "pistol",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "dagger",
+      "b": "spear",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [
-    {
-      "round": 8,
-      "matches": [
-        {
-          "a": "spear",
-          "b": "chainsaw",
-          "winner": "chainsaw",
-          "seed": 4226417455,
-          "video": "https://youtu.be/b_nWspjJrx0"
-        },
-        {
-          "a": "scythe",
-          "b": "cleaver",
-          "winner": "cleaver",
-          "seed": 4209639836,
-          "video": "https://youtu.be/UHWBYRAv6iQ"
-        },
-        {
-          "a": "hammer",
-          "b": "rapier",
-          "winner": "hammer",
-          "seed": 4259972693,
-          "video": "https://youtu.be/xMHAJAILTls"
-        },
-        {
-          "a": "flail",
-          "b": "war_axe",
-          "winner": "flail",
-          "seed": 4243195074,
-          "video": "https://youtu.be/he88fCJfYzg"
-        }
-      ]
-    },
-    {
-      "round": 4,
-      "matches": [
-        {
-          "a": "chainsaw",
-          "b": "cleaver",
-          "winner": "cleaver",
-          "seed": 2634437339,
-          "video": "https://youtu.be/8zDHYB9jPvc"
-        },
-        {
-          "a": "hammer",
-          "b": "flail",
-          "winner": "flail",
-          "seed": 2617659720,
-          "video": "https://youtu.be/8ZIzwXcZDZY"
-        }
-      ]
-    }
-  ],
+  "history": [],
   "champion": null,
-  "started": "2026-12-28T07:14:57.271Z",
-  "previousChampion": "shuriken"
+  "started": "2026-12-30T16:04:56.384Z",
+  "previousChampion": "cleaver"
 }
