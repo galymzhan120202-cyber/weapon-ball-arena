@@ -13,7 +13,7 @@
     "spear"
   ],
   "round": 8,
-  "matchIndex": 1,
+  "matchIndex": 2,
   "bracket": [
     {
       "a": "chainsaw",
@@ -25,9 +25,9 @@
     {
       "a": "cleaver",
       "b": "dual_daggers",
-      "winner": null,
-      "seed": null,
-      "video": null
+      "winner": "cleaver",
+      "seed": 1765580223,
+      "video": "https://youtu.be/eh1xU3O7UaA"
     },
     {
       "a": "nunchaku",
