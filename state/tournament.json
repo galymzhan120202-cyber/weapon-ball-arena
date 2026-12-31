@@ -12,39 +12,59 @@
     "dagger",
     "spear"
   ],
-  "round": 8,
-  "matchIndex": 3,
+  "round": 4,
+  "matchIndex": 0,
   "bracket": [
     {
       "a": "chainsaw",
-      "b": "warhammer",
-      "winner": "chainsaw",
-      "seed": 1748802604,
-      "video": "https://youtu.be/IhvV6Vu4ah8"
+      "b": "cleaver",
+      "winner": null,
+      "seed": null,
+      "video": null
     },
     {
-      "a": "cleaver",
-      "b": "dual_daggers",
-      "winner": "cleaver",
-      "seed": 1765580223,
-      "video": "https://youtu.be/eh1xU3O7UaA"
-    },
-    {
-      "a": "nunchaku",
-      "b": "pistol",
-      "winner": "pistol",
-      "seed": 1782357842,
-      "video": "https://youtu.be/WjCETt479cw"
-    },
-    {
-      "a": "dagger",
-      "b": "spear",
+      "a": "pistol",
+      "b": "dagger",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [],
+  "history": [
+    {
+      "round": 8,
+      "matches": [
+        {
+          "a": "chainsaw",
+          "b": "warhammer",
+          "winner": "chainsaw",
+          "seed": 1748802604,
+          "video": "https://youtu.be/IhvV6Vu4ah8"
+        },
+        {
+          "a": "cleaver",
+          "b": "dual_daggers",
+          "winner": "cleaver",
+          "seed": 1765580223,
+          "video": "https://youtu.be/eh1xU3O7UaA"
+        },
+        {
+          "a": "nunchaku",
+          "b": "pistol",
+          "winner": "pistol",
+          "seed": 1782357842,
+          "video": "https://youtu.be/WjCETt479cw"
+        },
+        {
+          "a": "dagger",
+          "b": "spear",
+          "winner": "dagger",
+          "seed": 1799135461,
+          "video": "https://youtu.be/3OvsW6eqlB8"
+        }
+      ]
+    }
+  ],
   "champion": null,
   "started": "2026-12-30T16:04:56.384Z",
   "previousChampion": "cleaver"
