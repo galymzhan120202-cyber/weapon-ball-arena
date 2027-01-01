@@ -12,19 +12,12 @@
     "dagger",
     "spear"
   ],
-  "round": 4,
-  "matchIndex": 1,
+  "round": 2,
+  "matchIndex": 0,
   "bracket": [
     {
-      "a": "chainsaw",
-      "b": "cleaver",
-      "winner": "cleaver",
-      "seed": 2335488664,
-      "video": "https://youtu.be/WcaVLlqCcbA"
-    },
-    {
-      "a": "pistol",
-      "b": "dagger",
+      "a": "cleaver",
+      "b": "pistol",
       "winner": null,
       "seed": null,
       "video": null
@@ -61,6 +54,25 @@
           "winner": "dagger",
           "seed": 1799135461,
           "video": "https://youtu.be/3OvsW6eqlB8"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "matches": [
+        {
+          "a": "chainsaw",
+          "b": "cleaver",
+          "winner": "cleaver",
+          "seed": 2335488664,
+          "video": "https://youtu.be/WcaVLlqCcbA"
+        },
+        {
+          "a": "pistol",
+          "b": "dagger",
+          "winner": "pistol",
+          "seed": 2352266283,
+          "video": "https://youtu.be/H7oSM-GREe0"
         }
       ]
     }
