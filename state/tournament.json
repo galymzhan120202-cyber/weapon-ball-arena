@@ -1,83 +1,51 @@
 {
-  "n": 51,
-  "id": 51,
+  "n": 52,
+  "id": 52,
   "size": 8,
   "entrants": [
-    "chainsaw",
-    "warhammer",
-    "cleaver",
+    "axe",
     "dual_daggers",
-    "nunchaku",
-    "pistol",
-    "dagger",
-    "spear"
+    "chainsaw",
+    "rapier",
+    "shuriken",
+    "claws",
+    "spear",
+    "war_axe"
   ],
-  "round": 2,
+  "round": 8,
   "matchIndex": 0,
   "bracket": [
     {
-      "a": "cleaver",
-      "b": "pistol",
+      "a": "axe",
+      "b": "dual_daggers",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "chainsaw",
+      "b": "rapier",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "shuriken",
+      "b": "claws",
+      "winner": null,
+      "seed": null,
+      "video": null
+    },
+    {
+      "a": "spear",
+      "b": "war_axe",
       "winner": null,
       "seed": null,
       "video": null
     }
   ],
-  "history": [
-    {
-      "round": 8,
-      "matches": [
-        {
-          "a": "chainsaw",
-          "b": "warhammer",
-          "winner": "chainsaw",
-          "seed": 1748802604,
-          "video": "https://youtu.be/IhvV6Vu4ah8"
-        },
-        {
-          "a": "cleaver",
-          "b": "dual_daggers",
-          "winner": "cleaver",
-          "seed": 1765580223,
-          "video": "https://youtu.be/eh1xU3O7UaA"
-        },
-        {
-          "a": "nunchaku",
-          "b": "pistol",
-          "winner": "pistol",
-          "seed": 1782357842,
-          "video": "https://youtu.be/WjCETt479cw"
-        },
-        {
-          "a": "dagger",
-          "b": "spear",
-          "winner": "dagger",
-          "seed": 1799135461,
-          "video": "https://youtu.be/3OvsW6eqlB8"
-        }
-      ]
-    },
-    {
-      "round": 4,
-      "matches": [
-        {
-          "a": "chainsaw",
-          "b": "cleaver",
-          "winner": "cleaver",
-          "seed": 2335488664,
-          "video": "https://youtu.be/WcaVLlqCcbA"
-        },
-        {
-          "a": "pistol",
-          "b": "dagger",
-          "winner": "pistol",
-          "seed": 2352266283,
-          "video": "https://youtu.be/H7oSM-GREe0"
-        }
-      ]
-    }
-  ],
+  "history": [],
   "champion": null,
-  "started": "2026-12-30T16:04:56.384Z",
+  "started": "2027-01-01T22:27:11.301Z",
   "previousChampion": "cleaver"
 }
