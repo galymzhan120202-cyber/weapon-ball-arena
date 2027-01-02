@@ -13,14 +13,14 @@
     "war_axe"
   ],
   "round": 8,
-  "matchIndex": 0,
+  "matchIndex": 1,
   "bracket": [
     {
       "a": "axe",
       "b": "dual_daggers",
-      "winner": null,
-      "seed": null,
-      "video": null
+      "winner": "axe",
+      "seed": 946908861,
+      "video": "https://youtu.be/WPWUHW7WvnY"
     },
     {
       "a": "chainsaw",
